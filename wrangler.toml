@@ -1,3 +1,7 @@
 name = "sveltia-cms-auth"
 main = "src/index.js"
 compatibility_date = "2026-11-11"
+
+# Keep the variables set in the Cloudflare dashboard (ALLOWED_DOMAINS, GITHUB_CLIENT_ID) when this Worker is rebuilt.
+# Without this, each deploy from this repo would remove them. Secrets are always kept.
+keep_vars = true
